@@ -72,3 +72,16 @@ with `selfcontained = FALSE` beside its `lib/`, plus the PNG, the two tables and
 copied to `fish-genomics/mt/`. The page `fish-genomics/mitochondria/` (content `tools/content/fish-mt.html`,
 tokens from `mt_tokens()`) is the third Fish genomics sub-tab. The figure shows the fish of the 303 nuclear
 analysis set only, ordered by the along-coast distance of each lagoon from `coastal_distance_site.tsv`.
+
+## Revision 2026-12-29: Lagoon map sub-tab
+User request: a map of all lagoons with the coastal units and subunits marked; clicking a lagoon lists its distance to every
+other one beside the map; the distance along the coast of each unit; distances for subunits; lagoon size. A separate page, not a
+notebook figure.
+- **Page:** `fish-genomics/lagoon-map/` (content `tools/content/fish-map.html`, tokens from `map_tokens()`), the fourth Fish genomics
+  sub-tab. Hand-written JavaScript over a local copy of Leaflet; the base map is USGS The National Map (public domain, no key).
+- **One selection, three views:** map, side list and the coast laid out straight all draw from the same selection. A lagoon, a
+  subunit or a unit can be selected; each has its own address (`#rincon-creek`, `#CO03`, `#conception`).
+- **Distances** are those of the project's along-coast tables. Eleven lagoons whose point in those tables was 1 to 7 km from the
+  lagoon were measured again by the same rule; the page names them and `lagoons.tsv` carries both positions.
+- **Colours** are the project's six unit colours, as in the notebooks and the Mitochondria page.
+- **Cache:** the script, style and data are requested with a version tag that `build.py` derives from their contents.

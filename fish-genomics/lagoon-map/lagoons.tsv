@@ -1,0 +1,77 @@
+lagoon	name_in_our_tables	unit	subunit	lat	lon	coast_km	bay_leg_km	open_water_ha	open_water_source	estuary_with_marsh_ha	recovery_plan_min_ha	recovery_plan_max_ha	kind	position	coast_km_in_our_tables	bay_leg_km_in_our_tables	note
+Smith River	Smith River	North Coast	NC01	41.93600	-124.20100	35.059	0.000	366.11	PMEP	481.29			river estuary	confirmed	35.059	0.000	
+Tillas Slough	Tillas Slough	North Coast	NC01	41.93031	-124.18879	35.591	0.000				2.0	3.0	slough of the Smith River estuary	confirmed	42.545	0.000	The plan's figure is a minimum; it puts up to 200 ha of habitat in the whole Smith River estuary.
+Lake Earl	Lake Earl	North Coast	NC01	41.82746	-124.18905	45.211	2.844	973.26	PMEP	1609.39			lagoon	confirmed	45.211	2.844	
+Stone Lagoon	Stone Lagoon	North Coast	NC02	41.25400	-124.09800	121.126	0.000	261.37	PMEP	264.13	270.0	300.0	lagoon	confirmed	121.126	0.000	
+Big Lagoon	Big Lagoon	North Coast	NC02	41.17800	-124.11800	129.581	0.000	603.3	PMEP	723.25	700.0	800.0	lagoon	confirmed	129.581	0.000	
+Mad River Slough	Mad River Slough	North Coast	NC03	40.88773	-124.13612	165.977	0.000						tidal slough of Humboldt Bay	confirmed	165.977	0.000	No size of its own on file: it opens into Humboldt Bay.
+McDaniel Slough	McDaniel Slough	North Coast	NC03	40.86195	-124.09990	178.949	0.000						tidal slough of Humboldt Bay	confirmed	178.949	0.000	No size of its own on file: it opens into Humboldt Bay.
+Arcata Bay	Arcata Bay	North Coast	NC03	40.84000	-124.10000	182.032	0.000				200.0	400.0	northern arm of Humboldt Bay	confirmed	182.032	0.000	The plan's figure is the goby habitat in northern Arcata Bay, not the whole bay.
+Ten Mile River	Ten Mile River	North Coast	NC04	39.55280	-123.76605	361.719	0.000	31.5	PMEP	87.7	30.0	50.0	river estuary	confirmed	361.719	0.000	
+Virgin Creek	Virgin Creek	North Coast	NC05	39.47156	-123.80364	372.070	0.000	3.18	PMEP	5.55	0.5	0.7	creek-mouth lagoon	confirmed	372.070	0.000	
+Pudding Creek	Pudding Creek	North Coast	NC05	39.45903	-123.80822	373.193	0.000	13.14	PMEP	28.75	5.0	6.0	creek-mouth lagoon	confirmed	373.193	0.000	
+Manchester State Beach	Manchester State Beach	North Coast	NC06	38.98807	-123.70099	429.634	0.000				1.0	3.1	beach with several ponds and creek mouths	approximate	429.634	0.000	Our records do not say which pond or creek mouth was sampled. The size and the outline are those of Davis Pond and Lake Davis.
+Salmon Creek	Salmon Creek	GBA	GBA01	38.35471	-123.06685	526.904	0.000	12.88	PMEP	32.68	9.0	12.0	creek-mouth lagoon	confirmed	526.904	0.000	
+Estero Americano	Estero Americano	GBA	GBA02	38.29569	-123.00213	541.035	0.000	94.48	PMEP	217.11	300.0	400.0	creek-mouth lagoon	confirmed	541.035	0.000	
+Estero de San Antonio	Estero de San Antonio	GBA	GBA02	38.27037	-122.97911	544.163	0.000	36.19	PMEP	86.41	200.0	300.0	creek-mouth lagoon	confirmed	544.163	0.000	
+Lagunitas Creek	Lagunitas Creek	GBA	GBA03	38.07900	-122.82700	593.579	7.752				10.0	20.0	creek mouth at the head of Tomales Bay	confirmed	593.579	7.752	
+Rodeo Lagoon	Rodeo Lagoon	GBA	GBA04	37.83077	-122.53139	632.779	0.000	17.2	PMEP	20.92	15.0	20.0	lagoon	confirmed	632.779	0.000	
+Tunitas Creek	Tunitas Creek	GBA	GBA05	37.35672	-122.39950	699.831	0.000	3.17	PMEP	3.18			creek-mouth lagoon	confirmed	699.831	0.000	
+San Gregorio	San Gregorio	GBA	GBA05	37.32253	-122.40300	703.627	0.000	5.73	PMEP	9.36	5.0	10.0	creek-mouth lagoon	confirmed	703.627	0.000	
+Pomponio State Beach	Pompino State Beach	GBA	GBA05	37.29762	-122.40592	706.515	0.000	1.72	PMEP	1.72			creek-mouth lagoon	confirmed	706.515	0.000	
+Pescadero Creek	Pescadero Creek	GBA	GBA05	37.26384	-122.40721	710.480	0.000	32.8	PMEP	129.1	30.0	30.0	creek-mouth lagoon	confirmed	710.480	0.000	
+Arroyo Frijoles (Bean Hollow)	Arroyo Frijoles (Bean Hollow)	GBA	GBA05	37.22535	-122.40901	714.969	0.000	13.35	NWI	17.81	1.5	2.0	creek mouth below a dammed pond	confirmed	714.969	0.000	The mapped area includes Lake Lucerne, the dammed pond behind the highway.
+Gazos Creek	Gazos Creek	GBA	GBA05	37.16548	-122.36152	723.646	0.000	1.03	PMEP	1.3			creek-mouth lagoon	confirmed	723.646	0.000	
+Waddell Creek	Waddell Creek	GBA	GBA06	37.09341	-122.27751	736.194	0.000	2.29	PMEP	16.86	5.0	7.0	creek-mouth lagoon	confirmed	736.194	0.000	
+Scott Creek	Scott Creek	GBA	GBA06	37.04190	-122.22693	743.380	0.000	2.04	PMEP	12.44	4.0	4.0	creek-mouth lagoon	confirmed	743.380	0.000	
+Laguna Creek	Laguna Creek	GBA	GBA06	36.98329	-122.15387	753.462	0.000	3.2	PMEP	5.76	1.0	1.5	creek-mouth lagoon	confirmed	753.462	0.000	
+Baldwin Creek	Baldwin Creek	GBA	GBA07	36.96698	-122.12333	757.520	0.000	1.45	PMEP	7.23	0.7	1.0	creek-mouth lagoon	confirmed	757.520	0.000	
+Corcoran Lagoon	Corcoran Lagoon	GBA	GBA08	36.96100	-121.98300	771.353	0.000	7.55	PMEP	8.66	6.0	8.0	lagoon	confirmed	771.353	0.000	
+Aptos Creek	Aptos Creek	GBA	GBA09	36.97127	-121.90568	779.518	0.000	1.44	PMEP	1.63	2.0	3.0	creek-mouth lagoon	confirmed	779.518	0.000	
+Pajaro River	Pajaro River	GBA	GBA10	36.85037	-121.80784	796.475	0.000	62.62	PMEP	367.66	50.0	60.0	river-mouth lagoon	confirmed	796.475	0.000	
+Bennett Slough	Bennett Slough	GBA	GBA11	36.81900	-121.78900	799.274	0.000	15.3	NWI	29.13	10.0	20.0	slough beside Elkhorn Slough	confirmed	799.274	0.000	
+Salinas River	Salinas River	GBA	GBA11	36.74947	-121.80408	806.918	0.000	85.69	PMEP	211.01	100.0	100.0	river-mouth lagoon	confirmed	806.918	0.000	
+Arroyo de Corral	Arroyo de Corral	Central Coast	CC01	35.68409	-121.28672	983.891	0.000	0.55	PMEP	1.69	1.0	2.0	creek-mouth lagoon	confirmed	983.891	0.000	
+Arroyo Laguna	Arroyo Laguna	Central Coast	CC02	35.65134	-121.21961	992.434	0.000	0.74	PMEP	1.13	4.0	5.0	creek-mouth lagoon	confirmed	991.038	0.000	
+Arroyo del Puerto	Arroyo del Puerto	Central Coast	CC02	35.64335	-121.18901	996.934	0.000	0.38	PMEP	0.61	0.5	1.0	creek-mouth lagoon	confirmed	995.407	0.000	
+Pico Creek	Pico Creek	Central Coast	CC02	35.61588	-121.14902	1001.716	0.000	0.97	PMEP	2.85	1.0	1.5	creek-mouth lagoon	confirmed	1001.716	0.000	
+San Simeon Creek	San Simeon Creek	Central Coast	CC02	35.59579	-121.12734	1005.539	0.000	3.58	PMEP	6.24	2.0	3.0	creek-mouth lagoon	confirmed	1005.539	0.000	
+Santa Rosa Creek	Santa Rosa Creek	Central Coast	CC02	35.56851	-121.11076	1008.414	0.000	3.16	PMEP	6.43	2.0	3.0	creek-mouth lagoon	confirmed	1008.414	0.000	
+Villa Creek	Villa Creek	Central Coast	CC03	35.46041	-120.97048	1026.788	0.000	2.17	PMEP	3.21	4.0	5.0	creek-mouth lagoon	confirmed	1025.504	0.000	
+San Geronimo Creek	San Geronimo Creek	Central Coast	CC03	35.44780	-120.93400	1030.554	0.000				0.2	0.5	creek-mouth lagoon	confirmed	1028.033	0.000	
+Cayucos Creek	Cayucos Creek	Central Coast	CC03	35.44951	-120.90751	1032.894	0.000	1.1	PMEP	1.53	0.8	1.5	creek-mouth lagoon	confirmed	1029.546	0.000	
+Willow Creek	Willow Creek	Central Coast	CC03	35.42806	-120.88274	1036.110	0.000	0.19	NWI	0.19	0.2	0.5	creek-mouth lagoon	confirmed	1034.389	2.725	
+Toro Creek	Torro Creek	Central Coast	CC03	35.41248	-120.87332	1037.397	0.000	0.34	NWI	15.94	0.1	0.2	creek-mouth lagoon	confirmed	1037.397	0.000	
+Morro Creek	Morro Creek	Central Coast	CC03	35.37768	-120.86369	1041.944	0.000	2.47	PMEP	2.52	0.8	1.5	creek-mouth lagoon	confirmed	1041.944	0.000	
+San Luis Obispo Creek	San Luis Obispo Creek	Conception	CO01	35.17900	-120.73800	1076.657	0.000	14.9	PMEP	17.16	20.0	20.0	creek-mouth lagoon	confirmed	1076.657	0.000	
+Pismo Creek	Pismo Creek	Conception	CO01	35.13402	-120.63932	1086.898	0.000	12.12	PMEP	12.38	3.0	5.0	creek-mouth lagoon	confirmed	1086.898	0.000	
+Arroyo Grande	Arroyo Grande	Conception	CO01	35.10039	-120.62863	1091.126	0.000	10.22	PMEP	17.69	3.0	5.0	creek-mouth lagoon	confirmed	1091.126	0.000	
+Shuman Creek	Shuman Creek	Conception	CO02	34.84605	-120.60961	1123.361	0.000	0.81	NWI	3.56	0.6	1.0	creek-mouth lagoon	confirmed	1123.361	0.000	
+San Antonio Creek	San Antonio Creek	Conception	CO02	34.80003	-120.62036	1128.050	0.000	4.08	PMEP	10.4	2.0	3.0	creek-mouth lagoon	confirmed	1130.567	2.557	
+Santa Ynez River	Santa Ynez River	Conception	CO02	34.69200	-120.60100	1141.246	0.000	81.86	PMEP	238.19	300.0	300.0	river-mouth lagoon	confirmed	1141.246	0.000	
+Cañada de Santa Anita	Canada de Santa Anita	Conception	CO03	34.46745	-120.30652	1194.201	0.000	0.24	NWI	0.24	2.0	3.0	creek-mouth lagoon	confirmed	1189.828	0.000	
+Cañada de Alegria	Canada de Alegria	Conception	CO03	34.47155	-120.27144	1196.729	0.000	0.81	NWI	1.26	0.2	0.5	creek-mouth lagoon	confirmed	1196.729	0.000	
+Gaviota Creek	Gaviota Creek	Conception	CO03	34.47136	-120.22658	1201.599	0.000	1.1	PMEP	2.88	5.0	8.0	creek-mouth lagoon	confirmed	1201.599	0.000	
+Arroyo Hondo	Arroyo Hondo	Conception	CO03	34.47371	-120.14124	1209.230	0.000	0.06	NWI	0.06	0.1	0.3	creek-mouth lagoon	confirmed	1209.230	0.000	
+Refugio Creek	Refugio Creek	Conception	CO03	34.46289	-120.06887	1216.444	0.000	0.23	NWI	2.76	0.3	0.6	creek-mouth lagoon	confirmed	1216.444	0.000	
+Winchester Canyon	Winchester Canyon	Conception	CO03	34.42908	-119.91247	1232.553	0.000	0.42	PMEP	1.12	0.2	0.6	creek-mouth lagoon	confirmed	1232.553	0.000	Also called Bell Canyon.
+Devereux Slough	Devereaux Slough	Conception	CO03	34.41430	-119.87570	1235.027	0.000	18.3	PMEP	25.78	13.0	15.0	lagoon	confirmed	1235.027	0.000	
+Arroyo Burro	Arroyo Burro	Conception	CO03	34.40280	-119.74259	1250.117	0.000	0.52	PMEP	0.56	1.0	3.0	creek-mouth lagoon	confirmed	1250.117	0.000	
+Mission Creek	Mission Creek	Conception	CO03	34.41261	-119.68720	1256.361	0.000	3.47	PMEP	3.47	0.2	0.6	creek-mouth lagoon	confirmed	1256.361	0.000	
+Andrée Clark Bird Refuge	Andre Clark Bird Refuge	Conception	CO03	34.41829	-119.66339	1258.644	0.000	11.17	PMEP	13.29	0.1	0.4	artificial pond, a former lagoon	confirmed	1258.644	0.000	
+Arroyo Paredon	Arroyo Paredon	Conception	CO03	34.41297	-119.55817	1268.164	0.000	0.11	NWI	0.11	0.1	0.4	creek-mouth lagoon	confirmed	1268.164	0.000	
+Rincon Creek	Rincon Creek	Conception	CO03	34.37391	-119.47690	1277.730	0.000	0.26	NWI	0.26	0.4	1.0	creek-mouth lagoon	confirmed	1277.730	0.000	
+Ventura River	Ventura River	LA_Ventura	LA01	34.27470	-119.30785	1298.438	0.000	7.21	PMEP	17.23	2.0	10.0	river-mouth lagoon	confirmed	1298.438	0.000	
+Santa Clara River	Santa Clara River	LA_Ventura	LA01	34.23400	-119.26300	1305.480	0.000	78.06	PMEP	130.06	30.0	50.0	river-mouth lagoon	confirmed	1305.480	0.000	
+Ormond Lagoon	Ormond Lagoon	LA_Ventura	LA01	34.13680	-119.18420	1321.921	0.000	20.74	PMEP	30.34	0.3	1.0	lagoon fed by the J Street drain	confirmed	1321.921	0.000	
+Zuma Canyon	Zuma Canyon	LA_Ventura	LA01	34.01526	-118.81984	1358.880	0.000	1.32	PMEP	1.78	2.4	2.4	creek-mouth lagoon	confirmed	1358.880	0.000	
+Malibu Lagoon	Malibu Lagoon	LA_Ventura	LA01	34.03392	-118.68270	1374.649	0.000	11.12	PMEP	13.71	6.0	10.0	lagoon	confirmed	1374.649	0.000	
+Topanga Lagoon	Topanga Lagoon	LA_Ventura	LA01	34.03900	-118.58300	1384.083	0.000	0.23	NWI	0.23	0.8	0.8	lagoon	confirmed	1384.083	0.000	
+San Mateo Creek	San Mateo Creek	South Coast	SC01	33.38582	-117.59365	1538.498	0.000	1.81	PMEP	4.33	4.0	6.0	creek-mouth lagoon	confirmed	1538.498	0.000	
+San Onofre Creek	San Onofre Creek	South Coast	SC01	33.38114	-117.57846	1540.214	0.000	0.89	PMEP	1.99	2.0	4.0	creek-mouth lagoon	confirmed	1540.214	0.000	
+Las Flores Creek	Las Flores Creek	South Coast	SC02	33.29059	-117.46478	1555.127	0.000	1.46	PMEP	3.48	1.0	3.0	creek-mouth lagoon	confirmed	1555.127	0.000	
+Hidden Lagoon	Hidden Lagoon	South Coast	SC02	33.27930	-117.45560	1555.959	0.000				0.5	1.0	lagoon	approximate	1555.959	0.000	No official map we have names or outlines this lagoon, so its place is only as good as our own point.
+Aliso Canyon	Aliso Canyon	South Coast	SC02	33.26446	-117.44243	1557.913	0.000	0.88	PMEP	6.59	0.4	0.8	creek-mouth lagoon	confirmed	1557.913	0.000	
+French Lagoon	French Lagoon	South Coast	SC02	33.26215	-117.44105	1558.344	0.000	5.06	PMEP	8.76	3.0	4.0	lagoon	confirmed	1559.778	0.000	
+Cockleburr Creek	Cockleburr Creek	South Coast	SC02	33.25065	-117.43192	1559.875	0.000	0.48	PMEP	0.72	0.1	0.4	creek-mouth lagoon	confirmed	1561.911	0.000	
+Santa Margarita River	Santa Margarita River	South Coast	SC02	33.23200	-117.41400	1562.531	0.000	90.12	PMEP	184.22	10.0	70.0	river-mouth lagoon	confirmed	1562.531	0.000	

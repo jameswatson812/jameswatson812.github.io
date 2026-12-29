@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lagoon map · Lingyu Zhan</title>
+<meta name="description" content="Interactive map of the tidewater goby lagoons of California: distances along the coast, coastal units and subunits, lagoon size.">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="../../">Lingyu Zhan</a>
+  <nav class="tabs" aria-label="Site">
+    <a href="../../">Home</a>
+    <a href="../../research/">Research</a>
+    <a href="../../publications/">Publications</a>
+    <a href="../../teaching/">Teaching</a>
+    <a href="../../fish-genomics/" aria-current="page">Fish genomics</a>
+    <a href="../../human-genomics/">Human genomics</a>
+  </nav>
+</div></header>
+<main class="wrap">
+<h1>Fish genomics</h1>
+<nav class="subtabs" aria-label="Fish genomics sections"><a href="../../fish-genomics/">F<sub>ST</sub> scans</a><a href="../../fish-genomics/heterozygosity/">Heterozygosity</a><a href="../../fish-genomics/mitochondria/">Mitochondria</a><a href="../../fish-genomics/lagoon-map/" aria-current="page">Lagoon map</a></nav>
+<link rel="stylesheet" href="leaflet/leaflet.css">
+<link rel="stylesheet" href="lagoon-map.css?v=3ec8cb94d8">
+<h2 id="lagoons">Lagoon map</h2>
+<p class="lede lm-lede">The 76 lagoons, creek mouths and estuaries our tidewater gobies come from, in 6 coastal units and 26 subunits. Click a lagoon to list its distance to every other one, measured along the coast.</p>
+<div class="lm" id="lagoon-map" data-v="3ec8cb94d8">
+  <div class="lm-bar">
+    <div class="lm-chips" role="group" aria-label="Coastal units"></div>
+    <select class="lm-pick" aria-label="Find a lagoon by name"></select>
+  </div>
+  <div class="lm-main">
+    <div class="lm-stage">
+      <div class="lm-map" role="region" aria-label="Map of the California coast with the sampled lagoons"></div>
+      <div class="lm-pair" aria-live="polite" hidden></div>
+      <div class="lm-base" role="group" aria-label="Background"><button type="button" data-base="map" aria-pressed="true">Map</button><button type="button" data-base="photo" aria-pressed="false">Aerial photo</button></div>
+    </div>
+    <aside class="lm-side" aria-label="Distances"><noscript><p>The map needs JavaScript. The same distances are in the tables under Data below.</p></noscript></aside>
+  </div>
+  <div class="lm-key"></div>
+  <section class="lm-strip" aria-label="The coast laid out straight">
+    <div class="lm-strip-head"><h3 class="lm-strip-title">The coast, laid out straight</h3><div class="lm-seg"><button type="button" data-strip="coast" aria-pressed="true">Whole coast</button><button type="button" data-strip="unit" aria-pressed="false" disabled>One unit</button></div></div>
+    <div class="lm-strip-scroll"><svg class="lm-strip-svg" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lagoons by their distance along the coast"></svg></div>
+  </section>
+</div>
+<script src="leaflet/leaflet.js"></script>
+<script src="lagoon-map.js?v=3ec8cb94d8"></script>
+<h3>Distance between coastal units</h3>
+<p>Kilometres along the coast, averaged over every pair of lagoons. In brackets, the two closest lagoons.</p>
+<div class="tablewrap"><table class="summary lm-matrix">
+  <thead><tr><th></th><th>North Coast</th><th>Greater Bay Area</th><th>Central Coast</th><th>Conception</th><th>Los Angeles/Ventura</th><th>South Coast</th></tr></thead>
+  <tbody>
+    <tr><td>North Coast</td><td>&ndash;</td><td>500 (97)</td><td>814 (554)</td><td>989 (647)</td><td>1,138 (869)</td><td>1,351 (1,109)</td></tr>
+    <tr><td>Greater Bay Area</td><td>500 (97)</td><td>&ndash;</td><td>315 (177)</td><td>490 (270)</td><td>639 (492)</td><td>852 (732)</td></tr>
+    <tr><td>Central Coast</td><td>814 (554)</td><td>315 (177)</td><td>&ndash;</td><td>175 (35)</td><td>324 (256)</td><td>537 (497)</td></tr>
+    <tr><td>Conception</td><td>989 (647)</td><td>490 (270)</td><td>175 (35)</td><td>&ndash;</td><td>149 (21)</td><td>362 (261)</td></tr>
+    <tr><td>Los Angeles/Ventura</td><td>1,138 (869)</td><td>639 (492)</td><td>324 (256)</td><td>149 (21)</td><td>&ndash;</td><td>213 (154)</td></tr>
+    <tr><td>South Coast</td><td>1,351 (1,109)</td><td>852 (732)</td><td>537 (497)</td><td>362 (261)</td><td>213 (154)</td><td>&ndash;</td></tr>
+  </tbody>
+</table></div>
+<h3>How to read it</h3>
+<ul>
+  <li><strong>Distance along the coast.</strong> The path follows the 1:10,000,000 Natural Earth shoreline. It crosses the mouth of a closed bay, such as San Francisco Bay or Tomales Bay, instead of going around it; Monterey Bay is open, so the path follows its shore. This shoreline is smoothed, so differences of less than about 1 km mean little.</li>
+  <li><strong>Subunits and units.</strong> The distance to a subunit or unit is the average over its lagoons; the second number is the closest one. The 6 units and 26 subunits are those of the U.S. Fish and Wildlife Service&rsquo;s 2005 recovery plan. Our GBA03 is its GB3, and our LA01 its LV1. The coloured line runs from the first to the last lagoon we sampled, thicker inside a subunit; it does not mark official boundaries.</li>
+  <li><strong>Size.</strong> Open water as mapped by the West Coast estuary map (Pacific Marine and Estuarine Fish Habitat Partnership) or the National Wetlands Inventory. The recovery plan&rsquo;s own estimate of goby habitat is shown beside it. For 12 lagoons the two are more than threefold apart, and a lagoon also grows and shrinks with rain and with the opening of its mouth. Six lagoons have only the plan&rsquo;s estimate and two have none.</li>
+  <li><strong>Position.</strong> Every marker was checked by eye on U.S. Geological Survey maps. Manchester State Beach and Hidden Lagoon are approximate. For 11 lagoons the point behind our earlier distance table was 1 to 7 km out of place, so they were measured again from the lagoon itself: Tillas Slough, Arroyo Laguna, Arroyo del Puerto, Villa Creek, San Geronimo Creek, Cayucos Creek, Willow Creek, San Antonio Creek, Cañada de Santa Anita, French Lagoon and Cockleburr Creek.</li>
+</ul>
+<h3>Data</h3>
+<ul>
+  <li><a href="lagoons.tsv">Lagoons</a> (TSV): position, distance along the coast, unit, subunit and size.</li>
+  <li><a href="lagoon_distances.tsv">Distances between lagoons</a> (TSV): all 2,850 pairs, along the coast and in a straight line, in km.</li>
+  <li><a href="subunit_distances.tsv">Distances between subunits</a> and <a href="unit_distances.tsv">between units</a> (TSV): average km along the coast.</li>
+</ul>
+<p class="small">Base map: USGS The National Map. Shoreline: Natural Earth. Map drawn with <a href="https://leafletjs.com">Leaflet</a>. Data of 2026-12-29.</p>
+</main>
+<footer class="site"><div class="wrap">&copy; 2026 Lingyu Zhan &middot; <a href="https://github.com/jameswatson812/jameswatson812.github.io">Site source</a></div></footer>
+</body>
+</html>

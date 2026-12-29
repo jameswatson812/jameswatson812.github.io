@@ -17,6 +17,10 @@ Personal site of Lingyu Zhan, served by GitHub Pages from `main` as plain static
   replacement or silent SNPs (NB10 site classes).
 - `fish-genomics/het/` — per-fish heterozygosity figures (NB05-full section 3), `27_export_het_widgets.job`.
 - `fish-genomics/heterozygosity/index.html` — the Heterozygosity sub-tab; `fish-genomics/index.html` is the F_ST sub-tab.
+- `fish-genomics/lagoon-map/` — the Lagoon map sub-tab: the page, its script and style (`lagoon-map.js`, `lagoon-map.css`), Leaflet
+  1.9.4 in `leaflet/`, and the data (`lagoons.json`, `outlines.json`, four TSV downloads). The data are written by
+  `scripts/10_geo/make_lagoon_map.py` in the goby project, straight into this folder; `scripts/10_geo/check_lagoon_map.py` there
+  reads every distance off the served page and compares it with the project's own tables.
 - `docs/DESIGN.md` — the approved design.
 
 Update a page: edit its file under `tools/content/`, run `python3 tools/build.py`, then

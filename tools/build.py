@@ -9,6 +9,8 @@ scaffold menu from fish-genomics/fst-101snp/meta.json (written by the export job
 a field is absent, the numbers fall back to the NB08 readout recorded in FALLBACK below.
 """
 import datetime
+import hashlib
+import html
 import json
 import pathlib
 
@@ -31,13 +33,16 @@ PAGES = [
      "Per-sample heterozygosity of the tidewater goby by coastal unit and subunit, coloured by sampling era.", "fish-het.html", 2),
     ("fish-genomics/mitochondria/index.html", "Fish genomics", "Mitochondria",
      "Pairwise mitochondrial differences among tidewater goby, one row and column per fish, ordered along the coast.", "fish-mt.html", 2),
+    ("fish-genomics/lagoon-map/index.html", "Fish genomics", "Lagoon map",
+     "Interactive map of the tidewater goby lagoons of California: distances along the coast, coastal units and subunits, lagoon size.", "fish-map.html", 2),
     # human-genomics/ is hand-maintained (password-gated pages added 2026-09-27) and is NOT generated here
 ]
 # sub-tabs shown on every Fish genomics page (output path prefix -> label)
 FISH_SUBNAV = [("F<sub>ST</sub> scans", "fish-genomics/"), ("Heterozygosity", "fish-genomics/heterozygosity/"),
-               ("Mitochondria", "fish-genomics/mitochondria/")]
+               ("Mitochondria", "fish-genomics/mitochondria/"), ("Lagoon map", "fish-genomics/lagoon-map/")]
 META_HET = ROOT / "fish-genomics" / "het" / "meta.json"
 META_MT = ROOT / "fish-genomics" / "mt" / "meta.json"
+MAP_DIR = ROOT / "fish-genomics" / "lagoon-map"
 PW_CLASSES = [("all", "fst-101snp-pairs", "All SNP classes"), ("replacement", "fst-101snp-pairs-replacement", "Replacement SNPs"),
               ("silent", "fst-101snp-pairs-silent", "Silent SNPs")]
 # the NB08 readout (goby_08_maruki_panels_R.ipynb, job 14746694), used only when meta.json lacks a field
@@ -167,6 +172,40 @@ def mt_tokens():
             "mt_max_diff": f'{m["max_differences"]:,}', "mt_block_rows": "\n".join(rows), "mt_exported": m.get("exported", "")}
 
 
+def map_tokens():
+    """Tokens for the Lagoon map page from fish-genomics/lagoon-map/lagoons.json (written by make_lagoon_map.py in the
+    goby project), and a version tag that changes whenever the script, the style or the data do."""
+    d = json.loads((MAP_DIR / "lagoons.json").read_text())
+    lag, units = d["lagoons"], d["units"]
+    tag = hashlib.sha256(b"".join((MAP_DIR / f).read_bytes() for f in
+                                  ("lagoon-map.js", "lagoon-map.css", "lagoons.json", "outlines.json"))).hexdigest()[:10]
+
+    def dist(a, b):
+        return abs(a["km"] - b["km"]) + a["leg"] + b["leg"]
+
+    def names(rows):
+        n = [html.escape(x["n"]) for x in rows]
+        return n[0] if len(n) == 1 else ", ".join(n[:-1]) + " and " + n[-1]
+
+    rows = []
+    for i, u in enumerate(units):
+        cells = []
+        for j, _ in enumerate(units):
+            v = [dist(a, b) for a in lag if a["u"] == i for b in lag if b["u"] == j]
+            cells.append("<td>&ndash;</td>" if i == j else f"<td>{sum(v) / len(v):,.0f} ({min(v):,.0f})</td>")
+        rows.append(f"    <tr><td>{html.escape(u['n'])}</td>{''.join(cells)}</tr>")
+    apart = [x for x in lag if "ha" in x and "plan" in x and (x["ha"] > 3 * x["plan"][1] or x["ha"] < x["plan"][0] / 3)]
+    moved = [x for x in lag if "tkm" in x]
+    words = {1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six", 7: "Seven", 8: "Eight", 9: "Nine"}
+    n_plan = sum("ha" not in x and "plan" in x for x in lag)
+    n_none = sum("ha" not in x and "plan" not in x for x in lag)
+    return {"map_version": tag, "map_n_lagoons": str(len(lag)), "map_n_units": str(len(units)), "map_n_subunits": str(len(d["subunits"])),
+            "map_n_pairs": f"{len(lag) * (len(lag) - 1) // 2:,}", "map_unit_heads": "".join(f"<th>{html.escape(u['n'])}</th>" for u in units),
+            "map_unit_rows": "\n".join(rows), "map_n_apart": str(len(apart)), "map_n_plan": words.get(n_plan, str(n_plan)),
+            "map_n_nosize": words.get(n_none, str(n_none)).lower(), "map_approx": names([x for x in lag if not x["ok"]]),
+            "map_n_moved": str(len(moved)), "map_moved": names(moved), "map_made": d["made"]}
+
+
 def fish_subnav(out):
     """The sub-tab bar for Fish genomics pages; the tab whose folder is the page's own is current."""
     depth = out.count("/")
@@ -198,7 +237,7 @@ def render(out, key, title, description, content, depth):
     body = (CONTENT / content).read_text()
     body = body.replace("{root}", root).replace("{scaffold_options}", scaffold_options())
     body = body.replace("{fish_subnav}", fish_subnav(out))
-    for token, value in {**page_numbers(), **pairwise_tokens(), **het_tokens(), **mt_tokens()}.items():
+    for token, value in {**page_numbers(), **pairwise_tokens(), **het_tokens(), **mt_tokens(), **map_tokens()}.items():
         body = body.replace("{" + token + "}", value)
     page_title = title if title == SITE_NAME else f"{title} · {SITE_NAME}"
     html = TEMPLATE.format(title=page_title, description=description, root=root, site_name=SITE_NAME,
